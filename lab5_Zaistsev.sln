@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    setlocale(LC_CTYPE, "ukr");
+    int a, b, s = 0;
+
+    cout << "Введiть цiле число a: ";
+    cin >> a;
+    cout << "Введiть цiле число b: ";
+    cin >> b;
+
+    int i = a;
+
+    while (i <= b) {
+        if (i % 2 != 0) {
+            s = s + i * i;
+        }
+        i++;
+    }
+
+    cout << "Сума квадратiв непарних чисел вiд " << a << " до " << b << " = " << s << endl;
+
+    return 0;
+}
